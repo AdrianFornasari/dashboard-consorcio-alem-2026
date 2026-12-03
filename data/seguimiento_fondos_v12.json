@@ -20,9 +20,10 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
-      "asOf": "2026-10",
+      "asOf": "2026-11",
       "sourceKind": "Liquidaciones mensuales con estado patrimonial y cuentas por pagar."
     },
     "lagos-2797": {
@@ -130,6 +131,12 @@
       "building": "lagos-2797",
       "name": "Obras de gas · cuotas informadas",
       "description": "Cuotas según acuerdos y devoluciones informadas."
+    },
+    {
+      "id": "alem-impermeabilizacion",
+      "building": "alem-1274",
+      "name": "Impermeabilización patio aire y luz sur",
+      "description": "Acopio extraordinario documentado en noviembre de 2026; la liquidación informa $2.000.000 íntegramente pendiente de pago al cierre."
     }
   ],
   "entries": [
@@ -1092,32 +1099,39 @@
       "page": 1,
       "paymentEvidence": "Pago no verificable con la documentación disponible",
       "note": "Fondo operativo a cuenta de cañerías centrales."
+    },
+    {
+      "id": "alem-1274:2026-11:impermeabilizacion",
+      "building": "alem-1274",
+      "month": "2026-11",
+      "project": "alem-impermeabilizacion",
+      "kind": "acopio",
+      "kindLabel": "Acopio liquidado",
+      "amount": 2000000,
+      "provider": "Gastos Varios",
+      "detail": "Acopio para trabajos impermeabilización patio aire luz sur",
+      "source": "Expensas202611.pdf",
+      "page": 2,
+      "paymentEvidence": "Pendiente de pago según saldo de cuentas por pagar noviembre 2026",
+      "note": "Liquidado como extraordinario. No se registra como pago efectuado."
     }
   ],
   "pendingSnapshots": [
     {
       "building": "alem-1274",
-      "month": "2026-10",
-      "project": "alem-camara",
-      "amount": 100000,
-      "source": "202610Expensas.pdf, p. 2",
-      "detail": "Saldo impago de acopio agosto 2026 (cámara)."
-    },
-    {
-      "building": "alem-1274",
-      "month": "2026-10",
-      "project": "alem-camara",
-      "amount": 1150000,
-      "source": "202610Expensas.pdf, p. 2",
-      "detail": "Saldo impago octubre 2026 para trabajo de cámara."
-    },
-    {
-      "building": "alem-1274",
-      "month": "2026-10",
+      "month": "2026-11",
       "project": "alem-acopios",
-      "amount": 300000,
-      "source": "202610Expensas.pdf, p. 2",
-      "detail": "Saldo impago octubre 2026, acopio extraordinario para reparaciones."
+      "amount": 150000,
+      "source": "Expensas202611.pdf, p. 2",
+      "detail": "Saldo impago de acopio octubre 2026."
+    },
+    {
+      "building": "alem-1274",
+      "month": "2026-11",
+      "project": "alem-impermeabilizacion",
+      "amount": 2000000,
+      "source": "Expensas202611.pdf, p. 2",
+      "detail": "Acopio noviembre 2026, impermeabilización patio aire luz sur, íntegramente impago."
     }
   ],
   "pendingMethod": "Sólo saldos impagos al 31/10/2026 informados en las cuentas por pagar de octubre. No acumular fotos de meses sucesivos."

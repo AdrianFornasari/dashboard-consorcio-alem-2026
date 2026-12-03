@@ -3,11 +3,11 @@
     "title": "Dashboard Expensas Alem 2026",
     "building": "Consorcio Alem 1268/74/80/82",
     "privacy": "Uso privado para consorcistas. No contiene nombres de propietarios en la sección de morosidad; sólo unidades funcionales.",
-    "lastLoadedMonth": "2026-10",
+    "lastLoadedMonth": "2026-11",
     "currency": "ARS",
     "dataPolicy": "Datos extraídos de liquidaciones mensuales de expensas e informes mensuales preparados para reunión de consorcio. Validar cada actualización contra el PDF mensual antes de publicar.",
-    "documentPolicy": "PDF mensual de octubre publicado en versión anonimizada (sin nombres de propietarios); el original debe conservarse fuera del repositorio público. Los datos están extraídos de las liquidaciones y deben verificarse contra las fuentes oficiales.",
-    "dataVersion": "2026-11-04-octubre-2026"
+    "documentPolicy": "Originales privados con nombres de titulares nunca en GitHub Pages. Documento de noviembre publicado: resumen reconstruido sin datos personales.",
+    "dataVersion": "2026-12-03-noviembre-2026"
   },
   "months": [
     {
@@ -2482,6 +2482,236 @@
         {
           "unit": "A13",
           "amount": 25500
+        }
+      ]
+    },
+    {
+      "id": "2026-11",
+      "label": "Noviembre 2026",
+      "monthShort": "Nov",
+      "pdf": "pdfs/202611Expensas_resumen_publico.pdf",
+      "report": "informes/202611-informe.pdf",
+      "cashStart": 8086605.43,
+      "cashFinal": 9598348.03,
+      "accountsPayable": 2150000,
+      "netCash": 7448348.03,
+      "ordinaryExpenses": 4764157.4,
+      "extraordinaryExpenses": 2000000,
+      "particularExpenses": 0,
+      "totalExpenses": 6764157.4,
+      "paidCurrent": 5529490.09,
+      "lateFeesCollected": 25000,
+      "debtRecovered": 1529508.06,
+      "interestCollected": 591901.85,
+      "otherIncome": 0,
+      "debtCapital": 1737893.03,
+      "interestReceivable": 560896.28,
+      "currentReceivables": 6767810.69,
+      "unidentifiedCollections": -84910,
+      "notes": "Noviembre: deuda de capital -32,5% y caja +18,7% frente a octubre. El principal cargo extraordinario es un acopio de $2.000.000 para impermeabilización del patio de aire y luz sur; está devengado, pero figura íntegramente impago al cierre. Cuentas por pagar totales $2.150.000, y caja neta de compromisos $7.448.348,03. Liquidación con vencimiento diciembre 2026.",
+      "composition": [
+        {
+          "category": "Servicios públicos",
+          "amount": 420632,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Abonos de servicios",
+          "amount": 121000,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Mantenimiento ordinario",
+          "amount": 195000,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Gastos bancarios",
+          "amount": 253085,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Limpieza",
+          "amount": 2237695,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Administración",
+          "amount": 593200,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Seguros",
+          "amount": 137129.2,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Ascensores",
+          "amount": 186000,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Seguridad",
+          "amount": 620416.2,
+          "type": "Ordinario"
+        },
+        {
+          "category": "Mantenimiento y reparaciones extraordinarias",
+          "amount": 2000000,
+          "type": "Extraordinario"
+        }
+      ],
+      "providers": [
+        {
+          "provider": "EPE Santa Fe",
+          "category": "Servicios públicos",
+          "detail": "EPE 5/2026, cuota 2 (dos imputaciones)",
+          "amount": 420632,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Electromecánica Melian",
+          "category": "Abonos de servicios",
+          "detail": "Abono bombas de agua, octubre 2026",
+          "amount": 82000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Landini Desinfección",
+          "category": "Abonos de servicios",
+          "detail": "Abono desinfección, octubre 2026",
+          "amount": 39000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Federico Romero",
+          "category": "Mantenimiento ordinario",
+          "detail": "Fijación de cables sueltos",
+          "amount": 35000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "GPS Automatización de Padín Gabriel",
+          "category": "Mantenimiento ordinario",
+          "detail": "Mantenimiento de portones, octubre 2026",
+          "amount": 160000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Roela Siro",
+          "category": "Gastos bancarios",
+          "detail": "Sistema de recaudación, noviembre 2026",
+          "amount": 253085,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Surlimp de Roldán Vanina",
+          "category": "Limpieza",
+          "detail": "Limpieza de balcones y patio, octubre 2026",
+          "amount": 114385,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Surlimp de Roldán Vanina",
+          "category": "Limpieza",
+          "detail": "Servicio general de limpieza, octubre 2026",
+          "amount": 2123310,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "CA Cupones-Cód. Barras",
+          "category": "Administración",
+          "detail": "Vinculación cupones y códigos de barras",
+          "amount": 48000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Federico Giorgi",
+          "category": "Administración",
+          "detail": "Honorarios administración, octubre 2026",
+          "amount": 505000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Librería ABC",
+          "category": "Administración",
+          "detail": "Fotocopias de expensas",
+          "amount": 40200,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Sancor Seguros",
+          "category": "Seguros",
+          "detail": "Seguro cobertura integral, cuota 9",
+          "amount": 137129.2,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Opción Ascensores",
+          "category": "Ascensores",
+          "detail": "Mantenimiento, octubre 2026",
+          "amount": 186000,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Centitower Seguridad Integral Rosario S.A.",
+          "category": "Seguridad",
+          "detail": "Monitoreo puerta de ingreso",
+          "amount": 620416.2,
+          "type": "Ordinario"
+        },
+        {
+          "provider": "Gastos Varios",
+          "category": "Mantenimiento y reparaciones extraordinarias",
+          "detail": "Acopio impermeabilización patio de aire y luz sur; liquidado, pendiente de pago",
+          "amount": 2000000,
+          "type": "Extraordinario"
+        }
+      ],
+      "debtors": [
+        {
+          "unit": "08-01",
+          "amount": 423294.23
+        },
+        {
+          "unit": "00-17",
+          "amount": 391644.1
+        },
+        {
+          "unit": "00-14",
+          "amount": 388804.7
+        },
+        {
+          "unit": "02-03",
+          "amount": 129600
+        },
+        {
+          "unit": "04-01",
+          "amount": 129600
+        },
+        {
+          "unit": "04-04",
+          "amount": 128600
+        },
+        {
+          "unit": "00-01",
+          "amount": 63300
+        },
+        {
+          "unit": "A2",
+          "amount": 52750
+        },
+        {
+          "unit": "A14",
+          "amount": 27200
+        },
+        {
+          "unit": "02-02",
+          "amount": 2600
+        },
+        {
+          "unit": "00-07",
+          "amount": 500
         }
       ]
     }

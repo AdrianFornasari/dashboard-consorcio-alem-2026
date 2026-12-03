@@ -1,33 +1,33 @@
 {
   "version": "1.3.0",
-  "generatedAt": "2026-11-26T00:18:24+00:00",
+  "generatedAt": "2026-12-03T23:26:47+00:00",
   "method": "Controles estructurales y aritméticos sobre JSON; documentos verificados sólo por presencia. Sin auditoría externa ni certificación de importes contra PDF.",
   "tolerance": "0.02",
   "sourcePolicy": "El cotejo con los PDFs, la confidencialidad y la conciliación bancaria requieren control adicional.",
   "funds": {
     "included": true,
-    "entries": 64,
+    "entries": 65,
     "unreferenced": 0,
-    "pending": 3
+    "pending": 2
   },
   "sourceHashes": {
-    "data/expensas-2026.json": "8d85a38ddda6c82097aa3cc36f268fdfbbb10e656429982bee640008b138d11f",
+    "data/expensas-2026.json": "601b2464f5554fab7b915485f12b09999740ffdedcac6190390d40e00119026d",
     "consorcios/lagos-2797/data/2025.json": "c70fa42c72fb7eeeb742989db30b2f8414ed37abae40f441a4ef600e128cdb98",
     "consorcios/lagos-2797/data/2026.json": "7eecb498d37bf0da0471b2063f05b43357130101823a3c6119e4b92ced77a159",
-    "data/seguimiento_fondos_v12.json": "c52dc4bef38c5f860f40c3d180fbda52378dade9948c9ec103a6820c95ad05ad"
+    "data/seguimiento_fondos_v12.json": "209815fd4063aa063958a0224fc5f9d787110c28cf3faf4fb2ccc4ae181f6ffe"
   },
   "summaries": {
     "alem-1274": {
       "name": "Consorcio Alem 1274",
-      "months": 10,
+      "months": 11,
       "states": {
-        "ok": 90,
+        "ok": 99,
         "warning": 0,
         "error": 0,
-        "pending": 20,
+        "pending": 22,
         "info": 0
       },
-      "asOf": "2026-10"
+      "asOf": "2026-11"
     },
     "lagos-2797": {
       "name": "Torre VI · Ovidio Lagos 2797",
@@ -1260,6 +1260,128 @@
           "title": "Contraste independiente con PDF original",
           "detail": "Los controles aritméticos usan el JSON. Se requiere cotejar cifras y partidas con el PDF original para certificar transcripción.",
           "source": "pdfs/202610Expensas.pdf"
+        }
+      ]
+    },
+    {
+      "building": "alem-1274",
+      "buildingName": "Consorcio Alem 1274",
+      "id": "2026-11",
+      "label": "Noviembre 2026",
+      "source": "data/expensas-2026.json",
+      "sourcePath": "data/expensas-2026.json → months[10]",
+      "pdf": "pdfs/202611Expensas_resumen_publico.pdf",
+      "report": "informes/202611-informe.pdf",
+      "total": "6764157.40",
+      "debt": "1737893.03",
+      "counts": {
+        "rubros": 10,
+        "movimientos": 15,
+        "unidades": 11
+      },
+      "checks": [
+        {
+          "id": "total-parts",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Gasto total = suma de tipos",
+          "detail": "Esperado $6,764,157.40 · obtenido $6,764,157.40 · diferencia $0.00.",
+          "source": "data/expensas-2026.json → months[10]",
+          "expected": "6764157.40",
+          "found": "6764157.40",
+          "difference": "0.00"
+        },
+        {
+          "id": "sum-composition",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Rubros = total",
+          "detail": "Esperado $6,764,157.40 · obtenido $6,764,157.40 · diferencia $0.00.",
+          "source": "data/expensas-2026.json → months[10] → composition",
+          "expected": "6764157.40",
+          "found": "6764157.40",
+          "difference": "0.00"
+        },
+        {
+          "id": "sum-providers",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Movimientos por proveedor = total",
+          "detail": "Esperado $6,764,157.40 · obtenido $6,764,157.40 · diferencia $0.00.",
+          "source": "data/expensas-2026.json → months[10] → providers",
+          "expected": "6764157.40",
+          "found": "6764157.40",
+          "difference": "0.00"
+        },
+        {
+          "id": "debt",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Deuda declarada = suma de unidades",
+          "detail": "Esperado $1,737,893.03 · obtenido $1,737,893.03 · diferencia $0.00.",
+          "source": "data/expensas-2026.json → months[10] → debtors",
+          "expected": "1737893.03",
+          "found": "1737893.03",
+          "difference": "0.00"
+        },
+        {
+          "id": "units",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Unidades únicas y definidas",
+          "detail": "11 unidades sin duplicados.",
+          "source": "data/expensas-2026.json → months[10] → debtors"
+        },
+        {
+          "id": "providers-form",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Movimientos identificados",
+          "detail": "15 movimientos con proveedor y monto.",
+          "source": "data/expensas-2026.json → months[10] → providers"
+        },
+        {
+          "id": "net-cash",
+          "state": "ok",
+          "group": "integridad",
+          "title": "Caja neta = caja final − cuentas por pagar",
+          "detail": "Esperado $7,448,348.03 · obtenido $7,448,348.03 · diferencia $0.00.",
+          "source": "data/expensas-2026.json → months[10]",
+          "expected": "7448348.03",
+          "found": "7448348.03",
+          "difference": "0.00"
+        },
+        {
+          "id": "report",
+          "state": "ok",
+          "group": "documentos",
+          "title": "Informe mensual disponible",
+          "detail": "Archivo PDF localizado en el proyecto.",
+          "source": "informes/202611-informe.pdf"
+        },
+        {
+          "id": "pdf",
+          "state": "ok",
+          "group": "documentos",
+          "title": "PDF publicado presente",
+          "detail": "El archivo existe. Esto no acredita que esté correctamente anonimizado.",
+          "source": "pdfs/202611Expensas_resumen_publico.pdf"
+        },
+        {
+          "id": "privacy",
+          "state": "pending",
+          "group": "privacidad",
+          "title": "Privacidad del PDF",
+          "detail": "La existencia del archivo no verifica ausencia de nombres o datos personales. Revisar antes de publicar.",
+          "source": "pdfs/202611Expensas_resumen_publico.pdf"
+        },
+        {
+          "id": "source-verified",
+          "state": "pending",
+          "group": "trazabilidad",
+          "title": "Contraste independiente con PDF original",
+          "detail": "Los controles aritméticos usan el JSON. Se requiere cotejar cifras y partidas con el PDF original para certificar transcripción.",
+          "source": "pdfs/202611Expensas_resumen_publico.pdf"
         }
       ]
     },
